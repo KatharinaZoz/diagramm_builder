@@ -1,0 +1,4 @@
+pandas[excel]
+matplotlib
+ttkbootstrap
+pyinstaller
